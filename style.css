@@ -1,0 +1,65 @@
+﻿body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: lightblue;
+}
+
+/* caixa da tela inicial */
+.login-box {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* centraliza na vertical */
+  align-items: center;     /* centraliza na horizontal */
+  gap: 15px;
+}
+
+/* campo de texto */
+input {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  width: 220px;
+  outline: none;
+}
+
+/* botão */
+button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  background-color: black;
+  color: white;
+  cursor: pointer;
+}
+
+/* área do site */
+.site {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* cartão principal */
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  color: black;
+  background: rgba(255, 255, 255, 0.75);
+  padding: 20px;
+  border-radius: 12px;
+}
+
+/* imagem do card */
+.card img {
+  width: 50vh;
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+.bem-vindo {
+  font-weight: bold;
+}

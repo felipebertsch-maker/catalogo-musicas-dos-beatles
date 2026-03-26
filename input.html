@@ -1,0 +1,57 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo</title> <!-- nome da aba -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Tela que aparece antes de entrar -->
+  <div class="login-box" id="loginBox">
+    <h2>Coloque seu nome</h2>
+
+    <form id="loginForm">
+      <input type="text" id="nome" placeholder="Digite seu nome" required>
+      <button type="submit">Entrar</button>
+    </form>
+  </div>
+
+  <!-- Conteúdo do site -->
+  <main class="site" id="site" style="display: none;">
+    <div class="card">
+      <h2>Maior Banda De Toda A História</h2>
+
+      <img 
+        src="https://igormiranda.com.br/wp-content/uploads/2022/05/beatles-1967-sgt-peppers-photoshoot.jpg" 
+        alt="Foto dos Beatles"
+      >
+
+      <p>Música do dia</p>
+
+      <a href="https://www.youtube.com/watch?v=VtXl8xAPAtA&list=RDVtXl8xAPAtA&start_radio=1">
+        Sgt Pepper's Lonely Hearts Club Band
+      </a>
+
+      <p class="bem-vindo">Bem-vindo, <span id="userName"></span>!</p>
+    </div>
+  </main>
+
+  <script>
+    const form = document.getElementById("loginForm");
+    const loginBox = document.getElementById("loginBox");
+    const site = document.getElementById("site");
+    const userName = document.getElementById("userName");
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault(); // impede de recarregar a página
+      const nome = document.getElementById("nome").value;
+      userName.textContent = nome; // coloca o nome na tela
+      loginBox.style.display = "none"; // esconde a tela inicial
+      site.style.display = "block"; // mostra o site
+    });
+  </script>
+
+</body>
+</html>
